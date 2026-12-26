@@ -51,7 +51,7 @@ domain while keeping authority, evidence, and failure handling explicit.
 ### [ZenInvest](https://github.com/zenouz-ai/zeninvest)
 
 <a href="https://github.com/zenouz-ai/zeninvest">
-  <img src="assets/zeninvest-poster.png" width="100%" alt="ZenInvest project poster showing a multi-agent investment committee and defense-in-depth risk controls" />
+  <img src="assets/zeninvest-poster.png" width="100%" alt="ZenInvest project poster: three AI models and fixed rules, and the published result, 37.8% winning trades against about 57% needed to break even" />
 </a>
 
 An open, audited experiment in where LLMs add value to investment decisions.
