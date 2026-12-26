@@ -121,6 +121,21 @@ sound before it is repaired and looped in code.
 
 <sub>Every person and place is AI-generated. Code under MIT; the artwork is all rights reserved.</sub>
 
+### [The Loom of Verrow](https://zenouz.ai/projects/loom-of-verrow/)
+
+<a href="https://zenouz.ai/projects/loom-of-verrow/">
+  <img src="assets/loom-of-verrow.jpg" width="100%" alt="The Loom of Verrow, a still from the film: young engineers in dark clothes lean over a machine whose light falls on their faces, in teal and mustard screenprint style" />
+</a>
+
+A 24-minute animated fable, adapted from Kayvan Zenouz's own book and made by one person with
+generative AI. A great House sells a machine that nobody can explain. The pictures,
+moving shots, and voices are AI-generated; every spoken word comes from the book, and
+code checks each line against it. New spending was about $41.
+
+**Explore:** [how it was made](https://zenouz.ai/projects/loom-of-verrow/)
+
+<sub>The film is finished and not yet public. All rights reserved.</sub>
+
 ## Research track
 
 <p>
