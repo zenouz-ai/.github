@@ -56,10 +56,12 @@ domain while keeping authority, evidence, and failure handling explicit.
 
 An open, audited experiment in where LLMs add value to investment decisions.
 A multi-LLM committee traded a paper account for six months and showed no entry
-edge; the evidence is published as a working paper. The redesign, ZEN-2, tests a
+edge; the evidence is published as a working paper. The redesign, ZEN-2, would test a
 thesis-driven agent against index and rules-only arms under a decision rule
 frozen in advance, while deterministic code keeps capital constraints, execution,
 and the final veto.
+Live operation has been paused since December 2026, and the project is kept as an
+open research archive.
 
 **Pattern:** published negative results · control arms · deterministic risk controls<br/>
 **Explore:** [repository](https://github.com/zenouz-ai/zeninvest) · [project brief](https://zenouz.ai/projects/zeninvest/) · [working paper](https://github.com/zenouz-ai/zeninvest/blob/main/docs/HONEST_AI_VALUE_REVIEW.md)
@@ -96,7 +98,7 @@ duality that explains why its tables are symmetric. A second paper records
 how the agents were organised, with the time and the cost.
 
 **Pattern:** AI writes the proofs · Lean checks them · a person chooses the questions and approves the main statements<br/>
-**Explore:** [repository](https://github.com/zenouz-ai/skew-braces-p3) · [paper](https://github.com/zenouz-ai/skew-braces-p3/blob/main/paper/main.pdf) · [process paper](https://github.com/zenouz-ai/skew-braces-p3/blob/main/process/main.pdf) · [archive](https://doi.org/10.5281/zenodo.25665168)
+**Explore:** [repository](https://github.com/zenouz-ai/skew-braces-p3) · [paper](https://github.com/zenouz-ai/skew-braces-p3/blob/main/paper/main.pdf) · [project brief](https://zenouz.ai/writing/skew-braces-thesis-to-lean/) · [process paper](https://github.com/zenouz-ai/skew-braces-p3/blob/main/process/main.pdf) · [archive](https://doi.org/10.5281/zenodo.25665168)
 
 <sub>By Kayvan Nejabati Zenouz. Preprints, not yet peer reviewed.</sub>
 
