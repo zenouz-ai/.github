@@ -42,7 +42,8 @@ consulting, and a research background in pure mathematics.
 </p>
 
 The same control pattern appears across investing, career workflows, forecasting,
-pricing, governed memory, simulation-first robotics, and generative video. Each project changes the
+pricing, governed memory, simulation-first robotics, generative video, and formal
+mathematics. Each project changes the
 domain while keeping authority, evidence, and failure handling explicit.
 
 ## Open-source systems
@@ -80,6 +81,20 @@ actions under operator control.
 **Explore:** [repository](https://github.com/zenouz-ai/zengrowth) · [project brief](https://zenouz.ai/projects/zengrowth/) · [working paper](https://github.com/zenouz-ai/zengrowth/blob/main/output/pdf/zengrowth-grounded-not-automated-v0.4.pdf)
 
 <sub>Working system under prospective evaluation. Generated materials require human review.</sub>
+
+## Mathematics and formal proof
+
+### [Skew braces of order p³](https://github.com/zenouz-ai/skew-braces-p3)
+
+A thesis in pure mathematics, reworked with AI agents and checked by the Lean
+proof assistant. The work corrected two values in the thesis and led to a
+duality that explains why its tables are symmetric. A second paper records
+how the agents were organised, with the time and the cost.
+
+**Pattern:** AI writes the proofs · Lean checks them · a person chooses the questions and approves the main statements<br/>
+**Explore:** [repository](https://github.com/zenouz-ai/skew-braces-p3) · [paper](https://github.com/zenouz-ai/skew-braces-p3/blob/main/paper/main.pdf) · [process paper](https://github.com/zenouz-ai/skew-braces-p3/blob/main/process/main.pdf) · [archive](https://doi.org/10.5281/zenodo.25665168)
+
+<sub>By Kayvan Nejabati Zenouz. Preprints, not yet peer reviewed.</sub>
 
 ## Generative art and investigation
 
