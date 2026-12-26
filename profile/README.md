@@ -86,6 +86,10 @@ actions under operator control.
 
 ### [Skew braces of order p³](https://github.com/zenouz-ai/skew-braces-p3)
 
+<a href="https://github.com/zenouz-ai/skew-braces-p3">
+  <img src="assets/skew-braces-poster.png" width="100%" alt="Skew braces of order p³: the symmetric table of results beside a drawing of the Heisenberg group with 125 elements" />
+</a>
+
 A thesis in pure mathematics, reworked with AI agents and checked by the Lean
 proof assistant. The work corrected two values in the thesis and led to a
 duality that explains why its tables are symmetric. A second paper records
