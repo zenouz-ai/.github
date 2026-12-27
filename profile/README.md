@@ -20,8 +20,8 @@ ZENOUZ.ai is a public AI lab for agentic systems, applied research, and product
 experiments. Models can research, reason, and explain, while deterministic
 software and human review retain authority over consequential decisions.
 
-Work spans finance, insurance, energy and utilities, robotics, and higher
-education. It draws on current enterprise AI leadership as Director of AI in
+Work spans investing, insurance pricing, careers, energy, robotics, generative
+art, and pure mathematics. It draws on current enterprise AI leadership as Director of AI in
 commercial insurance, earlier roles in FTSE-100 financial services and Big Four
 consulting, and a research background in pure mathematics.
 
@@ -55,8 +55,8 @@ domain while keeping authority, evidence, and failure handling explicit.
 </a>
 
 An open, audited experiment in where LLMs add value to investment decisions.
-A multi-LLM committee traded a paper account for six months and showed no entry
-edge; the evidence is published as a working paper. The redesign, ZEN-2, would test a
+A multi-LLM committee traded a paper account for six months, and an audit of 278
+realised trades found no evidence of an entry edge; the result is published as a working paper. The redesign, ZEN-2, would test a
 thesis-driven agent against index and rules-only arms under a decision rule
 frozen in advance, while deterministic code keeps capital constraints, execution,
 and the final veto.
@@ -66,7 +66,7 @@ open research archive.
 **Pattern:** published negative results · control arms · deterministic risk controls<br/>
 **Explore:** [repository](https://github.com/zenouz-ai/zeninvest) · [project brief](https://zenouz.ai/projects/zeninvest/) · [working paper](https://github.com/zenouz-ai/zeninvest/blob/main/docs/HONEST_AI_VALUE_REVIEW.md)
 
-<sub>Research proof of concept on a paper-trading account, with autonomous buying paused during the redesign. Not financial advice.</sub>
+<sub>Research proof of concept on a paper-trading account, now paused. Not financial advice.</sub>
 
 ### [ZenGrowth](https://github.com/zenouz-ai/zengrowth)
 
@@ -95,9 +95,9 @@ actions under operator control.
 A thesis in pure mathematics, reworked with AI agents and checked by the Lean
 proof assistant. The work corrected two values in the thesis and led to a
 duality that explains why its tables are symmetric. A second paper records
-how the agents were organised, with the time and the cost.
+how the agents were organised, with the time, the tokens and the errors.
 
-**Pattern:** AI writes the proofs · Lean checks them · a person chooses the questions and approves the main statements<br/>
+**Pattern:** AI writes the formal proofs · Lean checks them · a person chooses the questions and approves the main statements<br/>
 **Explore:** [repository](https://github.com/zenouz-ai/skew-braces-p3) · [paper](https://github.com/zenouz-ai/skew-braces-p3/blob/main/paper/main.pdf) · [project brief](https://zenouz.ai/writing/skew-braces-thesis-to-lean/) · [process paper](https://github.com/zenouz-ai/skew-braces-p3/blob/main/process/main.pdf) · [archive](https://doi.org/10.5281/zenodo.25665168)
 
 <sub>By Kayvan Nejabati Zenouz. Preprints, not yet peer reviewed.</sub>
