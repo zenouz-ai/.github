@@ -98,7 +98,7 @@ duality that explains why its tables are symmetric. A second paper records
 how the agents were organised, with the time, the tokens and the errors.
 
 **Pattern:** AI writes the formal proofs · Lean checks them · a person chooses the questions and approves the main statements<br/>
-**Explore:** [repository](https://github.com/zenouz-ai/skew-braces-p3) · [paper](https://github.com/zenouz-ai/skew-braces-p3/blob/main/paper/main.pdf) · [project brief](https://zenouz.ai/writing/skew-braces-thesis-to-lean/) · [process paper](https://github.com/zenouz-ai/skew-braces-p3/blob/main/process/main.pdf) · [archive](https://doi.org/10.5281/zenodo.25665168)
+**Explore:** [repository](https://github.com/zenouz-ai/skew-braces-p3) · [paper on arXiv](https://arxiv.org/abs/2612.43968) · [project brief](https://zenouz.ai/writing/skew-braces-thesis-to-lean/) · [process paper](https://github.com/zenouz-ai/skew-braces-p3/blob/main/process/main.pdf) · [archive](https://doi.org/10.5281/zenodo.25665168)
 
 <sub>By Kayvan Nejabati Zenouz. Preprints, not yet peer reviewed.</sub>
 
@@ -170,6 +170,7 @@ is spoken. New spending was about $5.
 - **[ZenLab](https://zenouz.ai/writing/zenlab-agentic-sandbox/):** qualifies agentic techniques through small, reproducible experiments and promotion gates
 - **[Stitch](https://zenouz.ai/writing/stitch-digital-twin/):** tests a wildlife-safe canal-cleaning robot in simulation before hardware spend
 - **[Matroid grid RL](https://zenouz.ai/writing/matroid-grid-rl-negative-result/):** a pre-registered study of a solver-free graph-theoretic mask for grid-control RL, reported as a negative result
+- **[Insurance models](https://zenouz.ai/writing/insurance-foundation-model-ranking/):** a test of a foundation model against the standard motor pricing method on public data, with a mixed result
 
 Explore the [project index](https://zenouz.ai/projects/),
 [research and publications](https://zenouz.ai/research/), and
